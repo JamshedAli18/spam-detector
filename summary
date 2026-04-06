@@ -1,0 +1,6 @@
+Spam Email & SMS Detector
+Built an end-to-end NLP-based spam detection system trained on the UCI SMS Spam Collection dataset (5,572 messages). Applied text preprocessing including lowercasing, URL/punctuation removal, stopword filtering, and lemmatization, then transformed text into numerical features using TF-IDF vectorization with bigrams. Trained and compared three classifiers — Naive Bayes, Logistic Regression, and Random Forest — with the Random Forest pipeline achieving 97.58% accuracy and a ROC-AUC of 0.9833 on the held-out test set. Deployed an interactive Streamlit web app featuring single-message detection with confidence scores, a visual pie chart breakdown, and a batch detection mode for classifying multiple messages at once.
+Tech: Python · Scikit-learn · NLTK · TF-IDF · Random Forest · Streamlit
+Dataset: SMS Spam Collection — Kaggle (UCI ML Repository)
+Live: (your Streamlit Cloud URL)
+
